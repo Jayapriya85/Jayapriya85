@@ -109,7 +109,7 @@ An AI-driven recruitment solution focused on improving hiring workflows through 
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jayapriya85&layout=compact&theme=default&hide_border=true"/>
+<img src="https://streak-stats.demolab.com?user=jayapriya85&theme=default&hide_border=true" />
 </p>
 
 ---

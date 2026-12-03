@@ -1,7 +1,7 @@
 
 <h1 align="center">Hi👋, I'm Jayapriya Ravichandran!!</h1>
 
-<h3 align="center">☁️ Aspiring Cloud & DevOps Engineer | 💻 Software Developer</h3>
+<h3 align="center">☁️Aspiring Cloud & DevOps Engineer | 💻Software Developer</h3>
 
 <p align="center">
   Computer Science and Engineering Student
@@ -13,97 +13,95 @@
 
 ---
 
-## 👩‍💻 About Me
+## 👩‍💻About Me
 
-- 🎓 Computer Science and Engineering Student.
-- ☁️ Passionate about Cloud Computing, AWS, DevOps, and Software Development.
-- 💻 Interested in building responsive web applications and cloud-based solutions.
-- 🌱 Learning AWS, Docker, Linux, Networking, and modern development technologies.
-- 🏆 Participated in technical hackathons and competitions, earning multiple recognitions.
-- 🤝 Strong communication, teamwork, and problem-solving skills.
+- 🎓 Computer Science and Engineering Student passionate about building technology-driven solutions.
+- ☁️ Exploring Cloud Computing, AWS, DevOps, and cloud infrastructure.
+- 💻 Interested in Full-Stack Development, Software Engineering, and Application Deployment.
+- 🔬 Interested in AI-powered systems, research, and innovative problem-solving.
+- 🌱 Continuously improving my technical skills through hands-on projects and practical learning.
+- 🎯 Focused on developing scalable applications and strengthening my cloud engineering expertise.
 
 ---
 
-## 💼 Internship Experience
+## 💼Professional Experience
 
-**Tech Intern – SS40 Networks Private Limited**
+### Tech Intern | SS40 Networks Private Limited
 - Developed, tested, and deployed full-stack web applications, handling end-to-end development, debugging, and production deployment.
 
-**Web Development Intern – Lasak Technologies**
+### Web Development Intern | Lasak Technologies
 - Built responsive web interfaces, enhanced UI components, resolved frontend issues, and managed source code using Git and GitHub.
 
 ---
 
-## 🚀 Projects
+## 🚀Featured Projects
 
-### 1. Placify – Placement Management System
-- Developed a centralized placement management platform for students and placement coordinators.
-- Features include student profile management, placement updates, and streamlined placement communication.
-- **Tech Stack:** React.js, Node.js, Express.js, MySQL, REST APIs, JavaScript, HTML5, CSS3.
+### 01. Placify | Placement Management System
+A centralized web application designed to streamline campus placement activities and improve communication between students and placement coordinators.
 
-### 2. CloudBox – Cloud-Based File Management System
-- Developed a cloud-based file management platform for file storage, sharing, and real-time collaboration.
-- **Tech Stack:** JavaScript, Tailwind CSS, Node.js, Supabase, Socket.io, Docker.
+- Student profile management and placement updates.
+- Organized placement information and communication workflows.
+- **Technologies:** React.js, Node.js, Express.js, MySQL, REST APIs, JavaScript.
 
-### 3. Attendance Management System – Employee Attendance & Administration Portal
-- Developed an attendance management system featuring real-time check-in/check-out, break tracking, PDF badge generation, Role-Based Access Control (RBAC), and admin analytics.
-- **Tech Stack:** React.js, Node.js, Express.js, PostgreSQL, Supabase, REST APIs, Tailwind CSS, Git.
+### 02. CloudBox | Cloud-Based File Management System
+A cloud-based file management solution designed to simplify file storage, sharing, and collaboration.
 
----
+- Cloud file storage and management.
+- File sharing and real-time collaboration.
+- **Technologies:** Node.js, Supabase, Socket.io, Docker, JavaScript, Tailwind CSS.
 
-## 📄 Research & Publications
+### 03. Attendance Management System | Employee Attendance & Administration Portal
+A web-based attendance solution designed to manage employee attendance and administrative operations.
 
-### HireMind – AI-Powered Recruitment Platform
-- Research work focused on AI-driven candidate screening, resume parsing, skill matching, and automated recruitment workflows.
-- **Keywords:** Artificial Intelligence, Resume Parsing, Candidate Screening, Skill Matching, Recruitment Automation.
-
----
-
-## 🏅 Certifications & Achievements
-
-- AWS Skill Builder – Cloud Practitioner Essentials
-- AWS Skill Builder – Networking Basics
-- AWS Cloud Quest – Cloud Practitioner
-- AWS Educate – Cloud Computing 101
-- AWS Educate – Getting Started with Cloud Operations
-- Cisco Networking Academy – Linux Essentials
-- NPTEL – Programming in Java
-- Cognizant TechnoVerse Hackathon – Certificate of Appreciation
-- Google Developer Groups (GDG) Solution Challenge – Certificate of Achievement
-- 🥇 1st Prize – Jack of All Trades, Karpagam College of Engineering
-- 🥈 2nd Prize – Questra, Karpagam College of Engineering
-- 🥈 2nd Prize – Photography, Mahendra College of Engineering
-- 🥉 3rd Prize – Project Presentation (Placify), Sri Sai Ranganathan College of Engineering
+- Real-time check-in, check-out, and break tracking.
+- PDF badge generation and Role-Based Access Control (RBAC).
+- Administrative analytics and attendance management.
+- **Technologies:** React.js, Node.js, Express.js, PostgreSQL, Supabase, REST APIs, Tailwind CSS.
 
 ---
 
-## 🛠️ Technical Skills
+## 🔬Research & Publications
 
-**Programming Languages**
+### HireMind | AI-Powered Recruitment Platform
+
+An AI-driven recruitment solution focused on improving hiring workflows through intelligent candidate evaluation.
+
+- AI-driven candidate screening.
+- Resume parsing and information extraction.
+- Skill-based candidate matching.
+- Automated recruitment workflows.
+
+**Research Focus:** Artificial Intelligence, Resume Analysis, Candidate Screening, Skill Matching, Recruitment Automation.
+
+---
+
+## 🛠️Technical Skills
+
+### Programming Languages
 <p>
   <img src="https://skillicons.dev/icons?i=java,js" />
 </p>
 
-**Frontend & Backend Development**
+### Frontend & Backend Development
 <p>
   <img src="https://skillicons.dev/icons?i=html,css,react,nodejs,express" />
 </p>
 
-**Cloud, DevOps & Tools**
+### Cloud & DevOps
 <p>
-  <img src="https://skillicons.dev/icons?i=aws,docker,linux,git,github" />
+  <img src="https://skillicons.dev/icons?i=aws,docker,linux" />
 </p>
 
-**Database & Development Tools**
+### Database & Developer Tools
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,supabase,vscode,postman" />
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,supabase,git,github,vscode,postman" />
 </p>
 
-**Core Concepts:** OOP, REST APIs, API Integration, MVC, CI/CD, Networking Fundamentals.
+**Core Concepts:** Object-Oriented Programming, REST APIs, API Integration, MVC Architecture, CI/CD, Networking Fundamentals.
 
 ---
 
-## 📊 GitHub Statistics
+## 📊GitHub Activity
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=jayapriya85&show_icons=true&theme=default&hide_border=true" height="165"/>
@@ -116,7 +114,7 @@
 
 ---
 
-## 📫 Connect With Me
+## 📫Let's Connect
 
 <p align="left">
   <a href="https://www.linkedin.com/in/jayapriya85">
@@ -131,5 +129,5 @@
 </p>
 
 <p align="center">
-  <i>Building Skills, Creating Solutions, and Growing Every Day 🚀</i>
+  <i>Building | Exploring | Innovating🚀</i>
 </p>
